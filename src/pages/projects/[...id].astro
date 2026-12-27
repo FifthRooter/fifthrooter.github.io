@@ -61,7 +61,7 @@ const { Content, headings } = await render(project);
         )
       }
     </div>
-    <TableOfContents headings={headings} />
+    {headings.length > 1 && <TableOfContents headings={headings} />}
     <article class="animate">
       <Content />
     </article>
