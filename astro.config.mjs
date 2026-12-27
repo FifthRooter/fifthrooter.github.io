@@ -6,7 +6,7 @@ import tailwindcss from "@tailwindcss/vite";
 // https://astro.build/config
 export default defineConfig({
   site: "https://fifthrooter.github.io",
-  integrations: [sitemap(), mdx()],
+  integrations: [sitemap(), mdx({ smartypants: false })],
   vite: {
     plugins: [tailwindcss()],
   },
